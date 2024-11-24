@@ -1,1 +1,1 @@
-Welcome to the Erisia wiki!
+Welcome to the Erisia Chronicle wiki!
