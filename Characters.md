@@ -1,32 +1,26 @@
-Player Characters:
-Pulpros Oranje
+Player Characters:<br>
+Pulpros Oranje<br>
+Marnie Wavebourne<br>
+Cassian Vaissel<br>
+Juniper Underwood<br>
+Lilias Kemp<br>
+Cassian Clone<br>
 
-Marnie Wavebourne
+Antagonists:<br>
+Snake<br>
+Freyot<br>
+Cassian Vaissel<br>
+Harlene Aureliana<br>
+Judas Trevino<br>
+Electrohead<br>
+Vespers<br>
 
-Cassian Vaissel
+Other NPCs:<br>
+Merrick<br>
+Boblin the Goblin<br>
 
-Juniper Underwood
-
-Lilias Kemp
-
-Cassian Clone
-
-
-Antagonists:
-Snake
-Freyot
-Cassian Vaissel
-Harlene Aureliana
-Judas Trevino
-Electrohead
-Vespers
-
-Other NPCs:
-Merrick
-Boblin the Goblin
-
-Minecraft Characters:
-Kermit
-Lord Chip
-Cuboid
-Tofu
+Minecraft Characters:<br>
+Kermit<br>
+Lord Chip<br>
+Cuboid<br>
+Tofu<br>
