@@ -1,10 +1,16 @@
 Player Characters:
 Pulpros Oranje
+
 Marnie Wavebourne
+
 Cassian Vaissel
+
 Juniper Underwood
+
 Lilias Kemp
+
 Cassian Clone
+
 
 Antagonists:
 Snake
